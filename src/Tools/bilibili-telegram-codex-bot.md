@@ -3,10 +3,12 @@ title: 用 Telegram 和 Codex 做一个 B 站视频总结机器人
 icon: robot
 editLink: false
 category:
-  - 知识点
+  - 业余项目
+  - AI
 tag:
   - Telegram
   - Codex
+  - Node.js
   - VuePress
 timeline: true
 ---
@@ -14,6 +16,8 @@ timeline: true
 在手机上刷到一条值得留存的 B 站视频，我通常先想知道它讲了什么。只有内容值得回看，才会整理成博客。为了把这两件事都放到手机上，我做了一个跑在 Mac 上的 Telegram Bot。发链接，先收带时间戳的总结。觉得值得写，再点「生成博客草稿」。收到预览后，可以继续修改，或者确认发布当时看到的版本。
 
 <!-- more -->
+
+[查看项目源码](https://github.com/badb0ttle/video-blog-bot)
 
 ## 先给视频总结，再决定要不要写稿
 
