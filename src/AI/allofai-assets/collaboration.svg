@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 652" width="720" height="652" role="img" aria-labelledby="title desc">
+  <title id="title">AllOfAI 首页的多智能体协作与交付流程</title>
+  <desc id="desc">需求方看预览后授权。Codex 在 Agent HUD 发起两轮评审，DeepSeek 只读复核并回信。Codex 经 Git 工作树、测试、构建和 GitHub Pages 交付，用 Ego Browser 核对正式站并交接记录。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10Z" fill="#425a74"/>
+    </marker>
+    <style>
+      text { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #192e47; text-anchor: middle; font-size: 18px }
+      .head { font-weight: 650; font-size: 22px }
+      .note { fill: #3c526c; font-size: 17px }
+      .link { stroke: #425a74; stroke-width: 2; fill: none; marker-end: url(#arrow) }
+      .stage { text-anchor: start; font-size: 17px; fill: #47627e; font-weight: 650 }
+    </style>
+  </defs>
+  <rect width="720" height="652" rx="20" fill="#f5f8fb"/>
+  <text class="stage" x="28" y="35">01　方案评审与授权</text>
+  <rect x="28" y="56" width="260" height="66" rx="12" fill="#fff3d6" stroke="#d7ad57"/>
+  <text class="head" x="158" y="97">需求方</text>
+  <path class="link" d="M82 201V125"/>
+  <path class="link" d="M233 123V199"/>
+  <text x="47" y="168" class="note">预览</text>
+  <text x="163" y="168" class="note">确认并授权</text>
+  <rect x="28" y="202" width="260" height="100" rx="12" fill="#dfeeff" stroke="#78a8db"/>
+  <text x="158" y="242" class="head">Codex · 主责</text>
+  <text x="158" y="275">测量、选方案、写代码</text>
+  <rect x="465" y="202" width="227" height="100" rx="12" fill="#ddf5ef" stroke="#67b4a5"/>
+  <text x="578" y="242" class="head">DeepSeek · 只读</text>
+  <text x="578" y="275">独立判断、复核差异</text>
+  <text x="376" y="194" class="note">测量结果与差异</text>
+  <path class="link" d="M289 213H461"/>
+  <text x="376" y="258" class="head">Agent HUD</text>
+  <path class="link" d="M464 288H292"/>
+  <text x="376" y="316" class="note">建议与验收条件</text>
+  <path class="link" d="M158 303V400"/>
+  <path d="M28 352H692" stroke="#abbccc" stroke-dasharray="5 6"/>
+  <text class="stage" x="191" y="384">02　授权后由 Codex 实施与验收</text>
+  <rect x="28" y="404" width="260" height="89" rx="12" fill="white" stroke="#a0b4c9"/>
+  <text x="158" y="441" class="head">Git Worktree</text>
+  <text x="158" y="472" class="note">4409cea → 5016111</text>
+  <path class="link" d="M289 450H430"/>
+  <text x="360" y="435" class="note">测试与构建</text>
+  <rect x="434" y="404" width="258" height="89" rx="12" fill="white" stroke="#a0b4c9"/>
+  <text x="563" y="441" class="head">GitHub Pages</text>
+  <text x="563" y="472" class="note">发布入口与静态资源</text>
+  <path class="link" d="M563 494V533"/>
+  <rect x="434" y="537" width="258" height="89" rx="12" fill="white" stroke="#a0b4c9"/>
+  <text x="563" y="574" class="head">正式站 · Ego Browser</text>
+  <text x="563" y="605" class="note">核对脚本、点击、检查焦点</text>
+  <path class="link" d="M433 582H292"/>
+  <text x="360" y="567" class="note">交接证据</text>
+  <rect x="28" y="537" width="260" height="89" rx="12" fill="#dfeeff" stroke="#78a8db"/>
+  <text x="158" y="574" class="head">需求方与评审方</text>
+  <text x="158" y="605" class="note">版本、实测结果、未验证项</text>
+</svg>
